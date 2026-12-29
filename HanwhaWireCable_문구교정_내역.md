@@ -41,3 +41,12 @@
 - 20쪽 "이름·연락처는 예시다": 홍길동 샘플 서명이라 유지
 - 22쪽 명함: 옵션 페이지라 "예시안" 표현 유지
 - 16쪽 Connection 이미지(Cables · Flow · Grid): 보조 키비주얼로 유지
+
+## 3차: 사명 표기 통일 (한화 Wire & Cable)
+
+| 쪽 | 변경 전 | 변경 후 |
+|---|---|---|
+| 22 명함 국문면 | 한화솔루션 Wire & Cable 부문 | 한화 Wire & Cable |
+| 22 명함 영문면 (2곳) | Hanwha Solutions Wire & Cable Division | Hanwha Wire & Cable |
+| 20 메일 서명 예시 | Hanwha Solutions Wire & Cable Division | Hanwha Wire & Cable |
+| 메일 서명 HTML 템플릿 | [Hanwha Solutions Wire & Cable Division] | [Hanwha Wire & Cable] |
